@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="" class="Logo">Colrd</a>
+        <nav id="nav">
+            <ul>
+                <li><a href="">Accueil</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">House</a></li>
+                <li><a href="">Dear</a></li>
+                <li><a href="">Whog</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="" class="Search">
+            <i class="fa-classic fa-solid fa-magnifying-glass"></i>
+            Search
+        </a>
+        <span class="menu" onclick="toggler()" id="menu">
+            <i class="fa-classic fa-solid fa-bars"></i>.
+        </span>
+    </header>
+    <section class="section_1">
+        <div class="div_gauche">
+            <span>PRESSING</span>
+            <h1>
+                Find your Dream Honetime width Confidence
+            </h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Recusandae nulla ab veniam. Consequatur eaque, praesentium asperiores itaque est, iusto facere, 
+                voluptate natus ratione at voluptatibus unde labore obcaecati voluptatum voluptates.
+            </p>
+            <a href="">Contact Us</a>
+
+        </div>
+        <div class="div_droit">
+            <img src="images/WhatsApp Image 2026-03-03 at 10.23.01.jpeg" alt="maison">
+
+        </div>
+
+    </section>
+
+
+    <script>
+      function toggler(){
+          var menu=document.getElementById("menu")
+        var nav=document.getElementById("nav")
+        if(menu.innerHTML=='<i class="fa-classic fa-solid fa-bars"></i>.'){
+            menu.innerHTML='<i class="fa-classic fa-solid fa-bars"></i>';
+            nav.style.display="block";
+        }else{
+             menu.innerHTML='<i class="fa-classic fa-solid fa-bars"></i>.';
+             nav.style.display="none";
+        }
+      }
+    </script>
+    <main class="container">
+        
+        <section class="hero-section">
+            <div class="hero-image">
+                <img src="images/H.jpg.jpg" alt="Maison moderne avec piscine">
+            </div>
+            <div class="hero-content">
+                <span class="badge">FEATURED LISTING</span>
+                <h1>Trouvez la maison de vos rêves dès maintenant</h1>
+                <p>Découvrez une sélection exclusive de propriétés situées dans les quartiers les plus prisés. Un accompagnement sur mesure pour votre projet immobilier.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-item"><span>🏠</span> Grandes pièces</div>
+                    <div class="feature-item"><span>🌳</span> Jardin privé</div>
+                    <div class="feature-item"><span>🏊</span> Piscine chauffée</div>
+                    <div class="feature-item"><span>🚗</span> Garage double</div>
+                </div>
+
+                <a href="#" class="btn-primary">Voir les détails</a>
+            </div>
+        </section>
+
+        <section class="listings">
+            <div class="section-header">
+                <h2>Nos dernières annonces</h2>
+                <p>Trouvez le bien qui vous correspond parmi nos nouveautés.</p>
+            </div>
+
+            <div class="listings-grid">
+                <div class="card">
+                    <img src="images/I.jpg.jpg" alt="Villa">
+                    <div class="card-body">
+                        <h3>Villa Contemporaine</h3>
+                        <p>Une architecture unique alliant confort et modernité en plein centre-ville.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/J.jpg.jpg" alt="Maison de luxe">
+                    <div class="card-body">
+                        <h3>Maison Familiale</h3>
+                        <p>L'endroit idéal pour voir grandir votre famille avec tout le confort nécessaire.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/K.jpg.jpg" alt="Maison de ville">
+                    <div class="card-body">
+                        <h3>Résidence de Prestige</h3>
+                        <p>Prestations haut de gamme et vue imprenable sur la vallée environnante.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-info">
+                <h4>Agence Immobilière</h4>
+                <p>Votre partenaire de confiance pour l'achat, la vente et la location de biens d'exception.</p>
+            </div>
+            <div class="footer-links">
+                <p><strong>Suivez-nous</strong></p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <p><strong>Contact</strong></p>
+                <p>contact@immo-luxe.com</p>
+                <p>+33 1 23 45 67 89</p>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
